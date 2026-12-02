@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @QbixSpain
-- 👀 I’m interested in electronics, automotive, sw development
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
+- 👀 I’m interested in electronics, automotive, sw development, cs research
+- 🌱 I’m currently learning AI speedup
 - 📫 How to reach me ...
 
 <!---
